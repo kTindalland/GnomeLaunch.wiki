@@ -1,2 +1,6 @@
 * [Home](https://github.com/kTindalland/GnomeLaunch/wiki/)
+* [Main](https://github.com/kTindalland/GnomeLaunch/wiki/main)
 * [Functions](https://github.com/kTindalland/GnomeLaunch/wiki/functions)
+* [Classes](https://github.com/kTindalland/GnomeLaunch/wiki/classes)
+* [Exceptions](https://github.com/kTindalland/GnomeLaunch/wiki/exceptions)
+* [Settings](https://github.com/kTindalland/GnomeLaunch/wiki/settings)
