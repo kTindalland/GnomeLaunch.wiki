@@ -1,4 +1,3 @@
-# importSettings
 ## Purpose
 This function's purpose is to retrieve settings from a defined file and return them as a list.
 
